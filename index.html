@@ -529,6 +529,7 @@
         var parts = res.stats.map(function (v, i) { return STAT_NAMES[i] + " " + v; });
         lines.push(parts.join("／") + "（合計 " + res.bst + "）");
         lines.push("高さ " + fmt1(res.height) + "m／重さ " + fmt1(res.weight) + "kg");
+        lines.push("https://b85sn.github.io/sonopoke/");
         lines.push("#そのキャラポケモンだったら");
         lines.push("#そのポケ");
         return lines.join("\n");
